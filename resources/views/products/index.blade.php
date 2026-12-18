@@ -129,6 +129,7 @@
 
     <table class="pony-table">
         <tr>
+            //แสดงผลข้อมูล
             <th>💗 รหัส</th>
             <th>🌷 ชื่อสินค้า</th>
             <th>💰 ราคา</th>
@@ -149,6 +150,7 @@
             <td>
                 <a class="pony-edit-btn" href="{{route('products.edit', $p)}}">✏️ แก้ไข</a>
 
+                //                                          ปุ่มลบสินค้า
                 <a class="pony-delete-btn" href="{{route('products.delete', $p)}}">🗑️ ลบ</a>
             </td>
         </tr>

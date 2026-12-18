@@ -89,10 +89,10 @@
             <br>
             มาเพิ่มสินค้าแสนน่ารักกันเถอะ !
         </p>
-
         <form action="{{route('products.store')}}" method="post">
-            @csrf
+            @csr
 
+            //กรอกชื่อ ราคา ลลอ. ลิงค์ ส่งข้อมูลด้วยpost
             <label for="" class="pony-label">🌷 ชื่อสินค้า</label>
             <input type="text" name="name" placeholder="ใส่ชื่อสินค้า...">
 
